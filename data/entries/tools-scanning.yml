@@ -178,3 +178,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-destiny-unicode-regex-forensics
+    url: "https://nandai.org/tools/unicode-regex-forensics"
+    title: Destiny Unicode Regex Forensics
+    author:
+      name: "@karany97"
+      url: "https://github.com/karany97"
+    category: tools-scanning
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-11-29"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-upload browser analyzer for Trojan Source (CVE-2021-42574) bidirectional overrides, Plane-14 watermarks, Unicode TR39 homoglyph confusables, and static AST ReDoS backtracking checks."
