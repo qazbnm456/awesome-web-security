@@ -194,3 +194,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Open-source collaborative IPS written in Go that analyzes visitor behavior and shares threat signals across a community of operators, maintained by [CrowdSec](https://github.com/crowdsecurity)."
+  - id: tools-preventing-har-sanitizer
+    url: "https://github.com/hanzili/har-sanitizer"
+    title: har-sanitizer
+    author:
+      name: "@hanzili"
+      url: "https://github.com/hanzili"
+    category: tools-preventing
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-11-30"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency local CLI for redacting cookies, Bearer tokens, JWTs, API keys, and emails from HTTP Archive (.har) files before sharing bug reports, by [@hanzili](https://github.com/hanzili)."
