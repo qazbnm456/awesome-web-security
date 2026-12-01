@@ -34,3 +34,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Check if your email or domain was compromised by infostealer malware, maintained by [Hudson Rock](https://www.hudsonrock.com/)."
+  - id: social-engineering-database-dark-radar
+    url: "https://investigation.darkradar.com/investigate"
+    title: Dark Radar
+    author:
+      name: Dark Radar
+      url: "https://darkradar.com/"
+    category: social-engineering-database
+    type: tool
+    languages: [en, zh, jp]
+    difficulty: intermediate
+    date_added: "2026-12-01"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Search infostealer leak records by domain, email or username, with a free masked API, maintained by [Dark Radar](https://darkradar.com/)."

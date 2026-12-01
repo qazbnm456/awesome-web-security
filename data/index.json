@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-01T14:17:15Z",
   "categories": [
     {
       "key": "digests",
@@ -5873,6 +5873,27 @@
       "difficulty": "intermediate",
       "date_added": "2026-05-12",
       "archive_url": "https://web.archive.org/web/20260512092421/https://www.hudsonrock.com/threat-intelligence-cybercrime-tools",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "social-engineering-database-dark-radar",
+      "url": "https://investigation.darkradar.com/investigate",
+      "title": "Dark Radar",
+      "author": {
+        "name": "Dark Radar",
+        "url": "https://darkradar.com/"
+      },
+      "category": "social-engineering-database",
+      "type": "tool",
+      "languages": [
+        "en",
+        "zh",
+        "jp"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-01",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },
