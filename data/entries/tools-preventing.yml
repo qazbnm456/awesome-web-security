@@ -194,3 +194,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Open-source collaborative IPS written in Go that analyzes visitor behavior and shares threat signals across a community of operators, maintained by [CrowdSec](https://github.com/crowdsecurity)."
+  - id: tools-preventing-corvus
+    url: "https://github.com/corvus-gateway/corvus"
+    title: Corvus
+    author:
+      name: "@corvus-gateway"
+      url: "https://github.com/corvus-gateway"
+    category: tools-preventing
+    type: tool
+    languages: [en, zh, jp]
+    difficulty: intro
+    date_added: "2026-12-03"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Self-hosted reverse proxy on OpenResty with a built-in WAF that blocks common attacks by default, plus automatic IP bans, rate limits, a browser challenge and a waiting room, managed from a web console, by [@corvus-gateway](https://github.com/corvus-gateway)."
