@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-05T20:08:05Z",
   "categories": [
     {
       "key": "digests",
@@ -6302,6 +6302,25 @@
       "archive_url": "http://web.archive.org/web/20230528094617/https://blog.sweepatic.com/art-of-subdomain-enumeration/",
       "last_checked": null,
       "status": "archived-only"
+    },
+    {
+      "id": "sub-domain-enumeration-five-free-sources",
+      "url": "https://astrae.us/blog/subdomain-enumeration-free-sources",
+      "title": "Subdomain Enumeration: 5 Free Sources That Actually Find Subdomains",
+      "author": {
+        "name": "Astraeus",
+        "url": "https://astrae.us/"
+      },
+      "category": "sub-domain-enumeration",
+      "type": "article",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intro",
+      "date_added": "2026-12-05",
+      "archive_url": null,
+      "last_checked": null,
+      "status": "active"
     },
     {
       "id": "tools-auditing-a2sv",

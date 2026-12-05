@@ -328,6 +328,8 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 <a name="sub-domain-enumeration"></a>
 ### Sub Domain Enumeration
 
+- [Subdomain Enumeration: 5 Free Sources That Actually Find Subdomains](https://astrae.us/blog/subdomain-enumeration-free-sources) - Certificate transparency, passive DNS, brute force, internet-wide scan datasets and search engines, with the tools and queries for each and a measurement of how much each source finds that the others miss. Written by [Astraeus](https://astrae.us/).
+
 <a name="crypto"></a>
 ### Crypto
 
