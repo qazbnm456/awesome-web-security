@@ -34,3 +34,19 @@ entries:
     fingerprint: null
     status: archived-only
     raw_rest: "Written by [Patrik Hudak](https://blog.sweepatic.com/author/patrik/)."
+  - id: sub-domain-enumeration-five-free-sources
+    url: "https://astrae.us/blog/subdomain-enumeration-free-sources"
+    title: "Subdomain Enumeration: 5 Free Sources That Actually Find Subdomains"
+    author:
+      name: Astraeus
+      url: "https://astrae.us/"
+    category: sub-domain-enumeration
+    type: article
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-05"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Certificate transparency, passive DNS, brute force, internet-wide scan datasets and search engines, with the tools and queries for each and a measurement of how much each source finds that the others miss. Written by [Astraeus](https://astrae.us/)."
