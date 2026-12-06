@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-ap
+    url: "https://github.com/xgbtxy/ap"
+    title: Agent Primitives (ap)
+    author:
+      name: "@xgbtxy"
+      url: "https://github.com/xgbtxy"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-07"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Single-binary Rust CLI and 37-tool MCP server with tree-sitter AST mapping, symbol-level auditing, CDP/HTTP probing, and a 6-gate security/verification runner by [@xgbtxy](https://github.com/xgbtxy)."
