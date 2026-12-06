@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-06T02:44:27Z",
   "categories": [
     {
       "key": "digests",
@@ -6216,6 +6216,25 @@
       "difficulty": "intro",
       "date_added": "2026-07-21",
       "archive_url": "https://web.archive.org/web/20260726072233/https://securemonk.io/insights/state-of-tls",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "ssl-tls-pqc-radar-mlkem-p256-2026",
+      "url": "https://spleyapp.github.io/spley-mcp-data-apis/datasets/pqc-radar/",
+      "title": "PQC-Radar: Live Post-Quantum TLS (X25519MLKEM768) & NIST P-256 Exposure Across 105 Global Domains",
+      "author": {
+        "name": "Spley Labs",
+        "url": "https://github.com/spleyapp/spley-mcp-data-apis"
+      },
+      "category": "ssl-tls",
+      "type": "article",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-06",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },
