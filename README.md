@@ -298,6 +298,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [SSL & TLS Penetration Testing](https://www.aptive.co.uk/blog/tls-ssl-security-testing/) - Written by [APTIVE](https://www.aptive.co.uk/).
 - [Practical introduction to SSL/TLS](https://github.com/Hakky54/mutual-tls-ssl) - Written by [@Hakky54](https://github.com/Hakky54).
 - [State of TLS on the public web](https://securemonk.io/insights/state-of-tls) - Live-data research across thousands of scanned hosts: protocol adoption, the TLS-versus-headers maturity gap, ECDSA drawing even with RSA, certificate lifetimes against the CA/B Forum 47-day schedule, and the end of OCSP stapling. Figures recompute from the scan corpus on each load.
+- [PQC-Radar: Live Post-Quantum TLS (X25519MLKEM768) & NIST P-256 Exposure Across 105 Global Domains](https://spleyapp.github.io/spley-mcp-data-apis/datasets/pqc-radar/) - Empirical Dec 2026 OpenSSL 3.5.8 TLS 1.3 & DoH DNSSEC study across 105 major domains: 93.3% negotiate hybrid X25519MLKEM768 while 7 major holdouts remain classical X25519 and 69.5% expose NIST P-256 across leaf certs, issuers, DNSSEC Alg 13, or OIDC/JWKS. Includes a free 20-domain JSON/CSV sample and a zero-dependency Node 24 CLI (`npx -y github:spleyapp/spley-mcp-data-apis --tool audit_pqc_readiness`).
 
 <a name="webmail"></a>
 ### Webmail

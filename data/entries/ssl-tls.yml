@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Live-data research across thousands of scanned hosts: protocol adoption, the TLS-versus-headers maturity gap, ECDSA drawing even with RSA, certificate lifetimes against the CA/B Forum 47-day schedule, and the end of OCSP stapling. Figures recompute from the scan corpus on each load."
+  - id: ssl-tls-pqc-radar-mlkem-p256-2026
+    url: "https://spleyapp.github.io/spley-mcp-data-apis/datasets/pqc-radar/"
+    title: "PQC-Radar: Live Post-Quantum TLS (X25519MLKEM768) & NIST P-256 Exposure Across 105 Global Domains"
+    author:
+      name: Spley Labs
+      url: "https://github.com/spleyapp/spley-mcp-data-apis"
+    category: ssl-tls
+    type: article
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-06"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Empirical Dec 2026 OpenSSL 3.5.8 TLS 1.3 & DoH DNSSEC study across 105 major domains: 93.3% negotiate hybrid X25519MLKEM768 while 7 major holdouts remain classical X25519 and 69.5% expose NIST P-256 across leaf certs, issuers, DNSSEC Alg 13, or OIDC/JWKS. Includes a free 20-domain JSON/CSV sample and a zero-dependency Node 24 CLI (`npx -y github:spleyapp/spley-mcp-data-apis --tool audit_pqc_readiness`)."
