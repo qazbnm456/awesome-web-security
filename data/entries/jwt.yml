@@ -34,3 +34,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "A per-user revocation cut-off from a production multi-tenant app: why it compares against `auth_time` rather than `iat`, the whole-seconds rounding bug it shipped with, and the routes that trusted the token. Written by [Ridam Agrawal](https://ridamagrawal.com)."
+  - id: jwt-jwt-tool
+    url: "https://github.com/ticarpi/jwt_tool"
+    title: jwt_tool
+    author:
+      name: "@ticarpi"
+      url: "https://github.com/ticarpi"
+    category: jwt
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-07"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Toolkit for testing JSON Web Tokens: decodes and tampers with claims, checks for known attacks (alg:none, RS/HS key confusion, null signature, JWKS and kid injection), cracks weak HMAC secrets and replays modified tokens against a target, by [@ticarpi](https://github.com/ticarpi)"
