@@ -130,3 +130,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Offline-first, self-hosted pentest & bug-bounty arsenal - searchable payloads, a click-to-build command generator, GTFOBins, wordlists, an embedded CyberChef, reverse shells and per-vulnerability checklists, with a live static demo - by [@inflictx](https://github.com/inflictx)."
+  - id: tools-penetration-testing-autorize
+    url: "https://github.com/Quitten/Autorize"
+    title: Autorize
+    author:
+      name: "@Quitten"
+      url: "https://github.com/Quitten"
+    category: tools-penetration-testing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-07"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Burp Suite extension for authorization testing that replays a high-privileged session's requests with a low-privileged or unauthenticated one and flags responses where access control looks unenforced (IDOR, BOLA, missing function-level checks), by [@Quitten](https://github.com/Quitten)"
