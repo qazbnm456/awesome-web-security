@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-07T14:38:03Z",
   "categories": [
     {
       "key": "digests",
@@ -3851,6 +3851,25 @@
       "difficulty": "intermediate",
       "date_added": "2026-10-02",
       "archive_url": "https://web.archive.org/web/20261102105058/https://easinvy.com/notes/revoke-a-jwt",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "jwt-jwt-tool",
+      "url": "https://github.com/ticarpi/jwt_tool",
+      "title": "jwt_tool",
+      "author": {
+        "name": "@ticarpi",
+        "url": "https://github.com/ticarpi"
+      },
+      "category": "jwt",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-07",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },

@@ -375,6 +375,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 
 - [Hardcoded secrets, unverified tokens, and other common JWT mistakes](https://semgrep.dev/blog/2020/hardcoded-secrets-unverified-tokens-and-other-common-jwt-mistakes/) - Written by [@ermil0v](https://twitter.com/ermil0v).
 - [How to revoke a JWT, from a system that does it](https://easinvy.com/notes/revoke-a-jwt) - A per-user revocation cut-off from a production multi-tenant app: why it compares against `auth_time` rather than `iat`, the whole-seconds rounding bug it shipped with, and the routes that trusted the token. Written by [Ridam Agrawal](https://ridamagrawal.com).
+- [jwt_tool](https://github.com/ticarpi/jwt_tool) - Toolkit for testing JSON Web Tokens: decodes and tampers with claims, checks for known attacks (alg:none, RS/HS key confusion, null signature, JWKS and kid injection), cracks weak HMAC secrets and replays modified tokens against a target, by [@ticarpi](https://github.com/ticarpi).
 
 ## Evasions
 
