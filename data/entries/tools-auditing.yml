@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-oleg-x402-tools
+    url: "https://github.com/foredstudio/oleg-x402-tools"
+    title: "OLEG x402 Audit Tools"
+    author:
+      name: "@foredstudio"
+      url: "https://github.com/foredstudio"
+    category: tools-auditing
+    type: tool
+    languages: [en, zh, jp]
+    difficulty: intermediate
+    date_added: "2026-12-09"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Pay-per-call HTTP 402 (Base USDC) security and verification APIs and Remote MCP server (`x402.fored.id`) for DNS/TLS, HTTP headers, OpenAPI linting, and supply-chain audits by [@foredstudio](https://github.com/foredstudio)."

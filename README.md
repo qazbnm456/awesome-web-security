@@ -580,6 +580,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [A2SV](https://github.com/hahwul/a2sv) - Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
 - [prowler](https://github.com/Alfresco/prowler) - Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
 - [slurp](https://github.com/hehnope/slurp) - Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
+- [OLEG x402 Audit Tools](https://github.com/foredstudio/oleg-x402-tools) - Pay-per-call HTTP 402 (Base USDC) security and verification APIs and Remote MCP server (`x402.fored.id`) for DNS/TLS, HTTP headers, OpenAPI linting, and supply-chain audits by [@foredstudio](https://github.com/foredstudio).
 
 <a name="tools-command-injection"></a>
 ### Command Injection
