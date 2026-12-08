@@ -705,6 +705,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [grayhatwarfare](https://buckets.grayhatwarfare.com/) - Public buckets by [grayhatwarfare](https://www.grayhatwarfare.com/).
 - [TIDoS-Framework](https://github.com/theInfectedDrake/TIDoS-Framework) - A comprehensive web application audit framework to cover up everything from Reconnaissance and OSINT to Vulnerability Analysis by [@_tID](https://github.com/theInfectedDrake).
 - [numasec](https://github.com/FrancescoStabile/numasec) - AI-driven penetration-testing platform that coordinates 10 agents and 38 vulnerability scanners covering OWASP Top 10, by [@FrancescoStabile](https://github.com/FrancescoStabile).
+- [Nodecode Cyber v1](https://nodecode.ai/cyber) - Abliterated DeepSeek V4.1 Flash LLM API (OpenAI & Anthropic compatible) with memory-only zero data retention and MIT-licensed security agent tooling (Nuclei, FFUF, Subfinder, OWASP ZAP, Semgrep, Trivy) by [Foresight Labs](https://nodecode.ai).
 
 <a name="tools-offensive"></a>
 ### Offensive
