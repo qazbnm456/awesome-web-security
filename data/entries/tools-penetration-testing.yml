@@ -130,3 +130,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Offline-first, self-hosted pentest & bug-bounty arsenal - searchable payloads, a click-to-build command generator, GTFOBins, wordlists, an embedded CyberChef, reverse shells and per-vulnerability checklists, with a live static demo - by [@inflictx](https://github.com/inflictx)."
+  - id: tools-penetration-testing-nodecode
+    url: "https://nodecode.ai/cyber"
+    title: Nodecode Cyber v1
+    author:
+      name: Foresight Labs
+      url: "https://nodecode.ai"
+    category: tools-penetration-testing
+    type: tool
+    languages: [en, zh, jp]
+    difficulty: intermediate
+    date_added: "2026-12-08"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Abliterated DeepSeek V4.1 Flash LLM API (OpenAI & Anthropic compatible) with memory-only zero data retention and MIT-licensed security agent tooling (Nuclei, FFUF, Subfinder, OWASP ZAP, Semgrep, Trivy) by [Foresight Labs](https://nodecode.ai)."
