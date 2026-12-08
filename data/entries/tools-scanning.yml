@@ -178,3 +178,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-globalvisions-compliance-action
+    url: "https://github.com/lrnzsp/globalvisions-compliance-action"
+    title: GlobalVisions Compliance Action
+    author:
+      name: "@lrnzsp"
+      url: "https://github.com/lrnzsp"
+    category: tools-scanning
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-08"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "MIT-licensed GitHub Action for automated web AI-crawler/agent-readiness audits (llms.txt, robots.txt, agent-card.json) and EU CRA CycloneDX/OSV CVE dependency scanning in CI by [@lrnzsp](https://github.com/lrnzsp)."
