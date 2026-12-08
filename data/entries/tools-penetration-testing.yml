@@ -130,3 +130,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Offline-first, self-hosted pentest & bug-bounty arsenal - searchable payloads, a click-to-build command generator, GTFOBins, wordlists, an embedded CyberChef, reverse shells and per-vulnerability checklists, with a live static demo - by [@inflictx](https://github.com/inflictx)."
+  - id: tools-penetration-testing-pentool
+    url: "https://github.com/DrXOps/pentool"
+    title: Pentool
+    author:
+      name: "@DrXOps"
+      url: "https://github.com/DrXOps"
+    category: tools-penetration-testing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-08"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Async terminal UI for web security testing that combines an intercepting proxy, repeater, intruder, vulnerability scanner, and reconnaissance in one workflow by [@DrXOps](https://github.com/DrXOps)."
