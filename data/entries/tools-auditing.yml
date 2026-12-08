@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-supabase-rls-guard-action
+    url: "https://github.com/PabloIan92/supabase-rls-guard-action"
+    title: "Supabase RLS Guard Action"
+    author:
+      name: "@PabloIan92"
+      url: "https://github.com/PabloIan92"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-07"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency static security auditor & GitHub Action for Supabase/PostgreSQL Row-Level Security (RLS) policies, unsafe SECURITY DEFINER RPCs, and leaked service-role keys with SARIF 2.1.0 Code Scanning output by [@PabloIan92](https://github.com/PabloIan92)."
