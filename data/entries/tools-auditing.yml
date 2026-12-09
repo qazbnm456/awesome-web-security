@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-fored-id-audit
+    url: "https://fored.id/audit"
+    title: fored.id/audit
+    author:
+      name: "@foredstudio"
+      url: "https://github.com/foredstudio"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-09"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Free 10-second live TLS, HTTP security headers, TTFB, and SEO mini-audit with SSRF-safe JSON API and optional 17-point automated report by [@foredstudio](https://github.com/foredstudio)."
