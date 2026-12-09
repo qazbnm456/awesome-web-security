@@ -580,7 +580,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [A2SV](https://github.com/hahwul/a2sv) - Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
 - [prowler](https://github.com/Alfresco/prowler) - Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
 - [slurp](https://github.com/hehnope/slurp) - Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
-- [fored.id/audit](https://fored.id/audit) - Free 10-second live TLS, HTTP security headers, TTFB, and SEO mini-audit with SSRF-safe JSON API and optional 17-point automated report.
+- [fored.id/audit](https://fored.id/audit) - Free 10-second live TLS, HTTP security headers, TTFB, and SEO mini-audit with SSRF-safe JSON API and optional 17-point automated report by [@foredstudio](https://github.com/foredstudio).
 
 <a name="tools-command-injection"></a>
 ### Command Injection
