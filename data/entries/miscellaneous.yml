@@ -658,3 +658,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "How DNSSEC, DANE, SPF/DKIM/DMARC and SMTP transport evidence becomes a finding, with the decision logic for each, the `dig` invocations to reproduce it independently, and the false positives to expect."
+  - id: miscellaneous-oleg-x402-tools
+    url: "https://x402.fored.id"
+    title: "oleg-x402-tools"
+    author:
+      name: FORED Studio
+      url: "https://x402.fored.id"
+    category: miscellaneous
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-10"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Deterministic x402 payment-gated security/dev utility APIs & MCP tools for web security auditing, header/DNS inspection, and automated developer workflows."
