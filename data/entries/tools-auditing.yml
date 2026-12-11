@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-website-security-checklist
+    url: "https://github.com/saahilgoel/website-security-checklist"
+    title: website-security-checklist
+    author:
+      name: "Rootscan team"
+      url: "https://github.com/saahilgoel/website-security-checklist"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-11"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "MIT checklist plus a passive, GET-only check.sh for HTTPS/TLS, security headers, cookies/CORS and exposed .env/.git files, for site owners checking their own sites."
