@@ -42,6 +42,8 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 
 ## Contents
 
+- [money-agent-guard-api](https://rapidapi.com/MahmoudE/api/money-agent-guard-api) - Zero-dependency AI Agent Security Firewall for prompt injection detection, SSRF URL validation, and 13-class secret redaction.
+
 - [Digests](#digests)
 - [Forums](#forums)
 - [Introduction](#intro)
