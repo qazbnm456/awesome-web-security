@@ -194,3 +194,18 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Open-source collaborative IPS written in Go that analyzes visitor behavior and shares threat signals across a community of operators, maintained by [CrowdSec](https://github.com/crowdsecurity)."
+  - id: tools-preventing-money-agent-guard-mcp
+    url: "https://github.com/mheci/money-agent-guard-mcp"
+    title: money-agent-guard-mcp
+    author:
+      name: "@mheci"
+      url: "https://github.com/mheci"
+    category: tools-preventing
+    type: tool
+    languages: [en, zh, jp]
+    difficulty: intermediate
+    date_added: "2026-12-12"
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency AI agent security firewall and MCP server for prompt-injection detection, SSRF private-CIDR/DNS-rebinding URL validation, and vault-safe secret redaction, maintained by [@mheci](https://github.com/mheci)."
