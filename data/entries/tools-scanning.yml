@@ -178,3 +178,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-webin-cve-kev-sbom-scanner
+    url: "https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/cve-kev-sbom-scanner"
+    title: Webin CVE KEV and OSV SBOM Scanner
+    author:
+      name: "@webinstudio-plugins"
+      url: "https://github.com/webinstudio-plugins"
+    category: tools-scanning
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-14"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency Python CLI and live zero-signup triage dashboard joining MITRE CVE, CISA KEV active exploits, FIRST EPSS 30-day exploit probability, and Google OSV package and batch SBOM vulnerability auditing across npm, PyPI, Go, Maven, Cargo, and NuGet by [@webinstudio-plugins](https://github.com/webinstudio-plugins)."
