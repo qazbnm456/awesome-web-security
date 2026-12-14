@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-quorumproof-domain-security-audit
+    url: "https://quorumproof.com/tools/domain-security-audit/"
+    title: "QuorumProof Domain Security Audit"
+    author:
+      name: "QuorumProof"
+      url: "https://quorumproof.com/"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-14"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Free passive DNS and email security posture audit for DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT records with draft policy checking and no signup."
