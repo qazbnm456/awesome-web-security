@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-nexusshield
+    url: "https://github.com/itsolutions-global/it-solutions-suite"
+    title: NexusShield (it-solutions-suite)
+    author:
+      name: "@itsolutions-global"
+      url: "https://github.com/itsolutions-global"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-14"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency pure-Python local-first secret scanner, Git commit history secret auditor, SARIF 2.1.0 & CycloneDX v1.5 SBOM exporter, and SPDX license compatibility gate (CLI, GitHub Action, and browser studio) by [@itsolutions-global](https://github.com/itsolutions-global)."
