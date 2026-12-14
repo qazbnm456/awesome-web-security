@@ -178,3 +178,16 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-coresec-io
+    url: "https://coresec.io/"
+    title: CoreSec.io
+    author:
+      name: "@mostafaelgendy4"
+      url: "https://github.com/mostafaelgendy4"
+    category: tools-scanning
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-14"
+    status: active
+    raw_rest: "Free passive web security scanner for a domain you own: it reads the HTTP security headers, TLS, DNS and email authentication, exposed files, JavaScript secrets and source maps that the site actually serves. Read-only, no account needed, and it also publishes its measurements of security headers and source map exposure across the top 1,000 Tranco domains."
