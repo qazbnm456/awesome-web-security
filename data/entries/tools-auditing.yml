@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-secposture
+    url: "https://secposture.packpasseu.com/?utm_source=github&utm_campaign=exp2-secposture-awesome-gh-v1"
+    title: "SecPosture"
+    author:
+      name: "techrelis Sp. z o.o."
+      url: "https://secposture.packpasseu.com/impressum"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-16"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Free zero-signup passive external DNS and HTTP security hygiene checker (SPF, DMARC, DKIM, CAA, TLS/HSTS, CSP, security headers) with an unedited live sample report for packpasseu.com (F, 32/100) and optional $19 remediation report."

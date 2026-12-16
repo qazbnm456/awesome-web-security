@@ -580,6 +580,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [A2SV](https://github.com/hahwul/a2sv) - Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
 - [prowler](https://github.com/Alfresco/prowler) - Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
 - [slurp](https://github.com/hehnope/slurp) - Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
+- [SecPosture](https://secposture.packpasseu.com/?utm_source=github&utm_campaign=exp2-secposture-awesome-gh-v1) - Free zero-signup passive external DNS and HTTP security hygiene checker (SPF, DMARC, DKIM, CAA, TLS/HSTS, CSP, security headers) with an unedited live sample report for packpasseu.com (F, 32/100) and optional $19 remediation report.
 
 <a name="tools-command-injection"></a>
 ### Command Injection
