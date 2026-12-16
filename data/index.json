@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-16T18:01:38Z",
   "categories": [
     {
       "key": "digests",
@@ -6363,6 +6363,25 @@
       "difficulty": "intermediate",
       "date_added": "2019-08-24",
       "archive_url": "https://web.archive.org/web/20240930090310/https://github.com/hehnope/slurp",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "tools-auditing-secposture",
+      "url": "https://secposture.packpasseu.com/?utm_source=github&utm_campaign=exp2-secposture-awesome-gh-v1",
+      "title": "SecPosture",
+      "author": {
+        "name": "techrelis Sp. z o.o.",
+        "url": "https://secposture.packpasseu.com/impressum"
+      },
+      "category": "tools-auditing",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intro",
+      "date_added": "2026-12-16",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },
