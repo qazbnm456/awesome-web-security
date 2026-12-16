@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-15T18:33:02Z",
   "categories": [
     {
       "key": "digests",
@@ -8231,6 +8231,25 @@
       "difficulty": "intro",
       "date_added": "2026-05-14",
       "archive_url": "https://web.archive.org/web/20260603160905/https://www.crowdsec.net/",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "tools-preventing-webdecoy-node",
+      "url": "https://github.com/WebDecoy/node",
+      "title": "WebDecoy Node SDK",
+      "author": {
+        "name": "WebDecoy",
+        "url": "https://github.com/WebDecoy"
+      },
+      "category": "tools-preventing",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intro",
+      "date_added": "2026-12-15",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },
