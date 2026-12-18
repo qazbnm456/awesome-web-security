@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-supabase-rls-browser-checker
+    url: "https://github.com/PastLiiight/supabase-rls-browser-checker"
+    title: Supabase RLS Browser Checker
+    author:
+      name: "@PastLiiight"
+      url: "https://github.com/PastLiiight"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-18"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-upload, 100% browser-local MIT security checker auditing Supabase RLS policies, PostgreSQL migration locks, `.env` secrets, and Stripe webhooks with 12 deterministic rules and copyable SQL patches by [@PastLiiight](https://github.com/PastLiiight)."

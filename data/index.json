@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-18T03:09:42Z",
   "categories": [
     {
       "key": "digests",
@@ -6363,6 +6363,25 @@
       "difficulty": "intermediate",
       "date_added": "2019-08-24",
       "archive_url": "https://web.archive.org/web/20240930090310/https://github.com/hehnope/slurp",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "tools-auditing-supabase-rls-browser-checker",
+      "url": "https://github.com/PastLiiight/supabase-rls-browser-checker",
+      "title": "Supabase RLS Browser Checker",
+      "author": {
+        "name": "@PastLiiight",
+        "url": "https://github.com/PastLiiight"
+      },
+      "category": "tools-auditing",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-18",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },
