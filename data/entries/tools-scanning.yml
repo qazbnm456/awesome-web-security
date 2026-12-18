@@ -178,3 +178,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-scanify
+    url: "https://scanify.to/"
+    title: Scanify
+    author:
+      name: "@techkar1m"
+      url: "https://github.com/techkar1m"
+    category: tools-scanning
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-19"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Link, file and IP checker that follows the redirect chain and checks domain age, the TLS certificate and brand look-alikes, then returns an allow, review or block verdict with reasons. Keyless REST API and a hosted MCP server for AI agents."
