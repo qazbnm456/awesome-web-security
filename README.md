@@ -580,6 +580,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [A2SV](https://github.com/hahwul/a2sv) - Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
 - [prowler](https://github.com/Alfresco/prowler) - Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
 - [slurp](https://github.com/hehnope/slurp) - Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
+- [Supabase RLS Browser Checker](https://github.com/PastLiiight/supabase-rls-browser-checker) - Zero-upload, 100% browser-local MIT security checker auditing Supabase RLS policies, PostgreSQL migration locks, `.env` secrets, and Stripe webhooks with 12 deterministic rules and copyable SQL patches by [@PastLiiight](https://github.com/PastLiiight).
 
 <a name="tools-command-injection"></a>
 ### Command Injection
