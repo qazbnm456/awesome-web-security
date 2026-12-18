@@ -898,6 +898,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [Grokking Web Application Security](https://www.manning.com/books/grokking-web-application-security) - Hands-on introduction to web application security fundamentals by Malcolm McDonald (Manning).
 - [htb-writeups](https://github.com/momenbasel/htb-writeups) - Comprehensive Hack The Box writeup collection covering 75+ web challenges including XSS, SQLi, SSTI, SSRF, and deserialization, by [@momenbasel](https://github.com/momenbasel).
 - [From DNS Evidence to a Finding: DNS and Mail Security Methodology](https://admintoolkit.io/guides/dns-mail-security-methodology/) - How DNSSEC, DANE, SPF/DKIM/DMARC and SMTP transport evidence becomes a finding, with the decision logic for each, the `dig` invocations to reproduce it independently, and the false positives to expect.
+- [Old WordPress and jQuery Versions Still Running (December 2026)](https://realdatahq.com/reports/wordpress-jquery-versions?utm_source=github&utm_campaign=launch1217_awesome_web_security) - Crawl of 650,277 domains, 9 to 17 Dec 2026: 9,068 of 58,326 WordPress sites that show a version run a release WordPress.org lists as insecure, and 17,077 of 34,779 sites that show a jQuery version run one older than 3.5.0, which fixed two XSS flaws.
 
 ## Code of Conduct
 

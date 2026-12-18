@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-18T00:40:12Z",
   "categories": [
     {
       "key": "digests",
@@ -4702,6 +4702,22 @@
       "difficulty": "intermediate",
       "date_added": "2026-09-14",
       "archive_url": "https://web.archive.org/web/20260914124718/https://admintoolkit.io/guides/dns-mail-security-methodology/",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "miscellaneous-wordpress-jquery-versions-majestic-million",
+      "url": "https://realdatahq.com/reports/wordpress-jquery-versions?utm_source=github&utm_campaign=launch1217_awesome_web_security",
+      "title": "Old WordPress and jQuery Versions Still Running (December 2026)",
+      "author": null,
+      "category": "miscellaneous",
+      "type": "article",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intro",
+      "date_added": "2026-12-18",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },

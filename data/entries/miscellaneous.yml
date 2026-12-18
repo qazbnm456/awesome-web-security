@@ -658,3 +658,16 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "How DNSSEC, DANE, SPF/DKIM/DMARC and SMTP transport evidence becomes a finding, with the decision logic for each, the `dig` invocations to reproduce it independently, and the false positives to expect."
+  - id: miscellaneous-wordpress-jquery-versions-majestic-million
+    url: "https://realdatahq.com/reports/wordpress-jquery-versions?utm_source=github&utm_campaign=launch1217_awesome_web_security"
+    title: "Old WordPress and jQuery Versions Still Running (December 2026)"
+    category: miscellaneous
+    type: article
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-18"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Crawl of 650,277 domains, 9 to 17 Dec 2026: 9,068 of 58,326 WordPress sites that show a version run a release WordPress.org lists as insecure, and 17,077 of 34,779 sites that show a jQuery version run one older than 3.5.0, which fixed two XSS flaws."
