@@ -178,3 +178,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-idoracle
+    url: "https://github.com/aniketatgithub/idoracle"
+    title: IDORacle
+    author:
+      name: "Aniket Kumar Tikariha"
+      url: "https://github.com/aniketatgithub"
+    category: tools-scanning
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-17"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Canary-confirmed BOLA/IDOR testing for your own API: stateful OpenAPI sequences, cross-user differential replay, findings confirmed only when the owner's canary leaks, shrunk to minimal curl repros with a CI gate, by [@aniketatgithub](https://github.com/aniketatgithub)."
