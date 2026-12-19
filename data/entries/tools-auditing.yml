@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-ai-app-production-checklist
+    url: "https://github.com/mhmadreza/ai-app-production-checklist"
+    title: AI App Production Checklist
+    author:
+      name: "@mhmadreza"
+      url: "https://github.com/mhmadreza"
+    category: tools-auditing
+    type: tool
+    languages: [en, zh, jp]
+    difficulty: intermediate
+    date_added: "2026-12-19"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Read-only PostgreSQL/Supabase RLS audit SQL queries and zero-dependency client JS bundle secret scanner by [@mhmadreza](https://github.com/mhmadreza)."

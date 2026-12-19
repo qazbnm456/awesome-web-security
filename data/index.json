@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-19T14:31:42Z",
   "categories": [
     {
       "key": "digests",
@@ -6363,6 +6363,27 @@
       "difficulty": "intermediate",
       "date_added": "2019-08-24",
       "archive_url": "https://web.archive.org/web/20240930090310/https://github.com/hehnope/slurp",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "tools-auditing-ai-app-production-checklist",
+      "url": "https://github.com/mhmadreza/ai-app-production-checklist",
+      "title": "AI App Production Checklist",
+      "author": {
+        "name": "@mhmadreza",
+        "url": "https://github.com/mhmadreza"
+      },
+      "category": "tools-auditing",
+      "type": "tool",
+      "languages": [
+        "en",
+        "zh",
+        "jp"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-19",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },
