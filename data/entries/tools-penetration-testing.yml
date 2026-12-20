@@ -130,3 +130,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Offline-first, self-hosted pentest & bug-bounty arsenal - searchable payloads, a click-to-build command generator, GTFOBins, wordlists, an embedded CyberChef, reverse shells and per-vulnerability checklists, with a live static demo - by [@inflictx](https://github.com/inflictx)."
+  - id: tools-penetration-testing-hisn
+    url: "https://mohamedhanyegdm-sudo.github.io/hisn-vuln-tool/"
+    title: HISN
+    author:
+      name: "@mohamedhanyegdm-sudo"
+      url: "https://github.com/mohamedhanyegdm-sudo"
+    category: tools-penetration-testing
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-20"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Arabic-first, single-file vulnerability assessment workbench: CVSS v3.1 scoring, a 60-entry vulnerability playbook with detection and fix steps, CVE enrichment with NVD, EPSS and CISA KEV, Nmap/ZAP/Nessus import, and client-ready report generation, all in the browser by [@mohamedhanyegdm-sudo](https://github.com/mohamedhanyegdm-sudo)."
