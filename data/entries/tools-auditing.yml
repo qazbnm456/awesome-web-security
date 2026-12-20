@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-certlens
+    url: "https://github.com/ranxiang116-cmyk/certlens"
+    title: CertLens
+    author:
+      name: "@ranxiang116-cmyk"
+      url: "https://github.com/ranxiang116-cmyk"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-20"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency offline X.509 certificate, fullchain, and CSR auditor with expiry checks, chain-order validation, local RSA/EC private-key matching, and a CI-ready Node.js CLI by [@ranxiang116-cmyk](https://github.com/ranxiang116-cmyk)."
