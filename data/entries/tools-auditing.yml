@@ -50,3 +50,16 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-supalens
+    url: "https://supalens.qthink.ai"
+    title: SupaLens
+    author:
+      name: qthink Company
+      url: "https://supalens.qthink.ai"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-21"
+    status: active
+    raw_rest: "Simulates Supabase row-level security policies on sample rows in the browser without connecting to a database."
