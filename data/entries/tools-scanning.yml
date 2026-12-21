@@ -178,3 +178,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-hardenship
+    url: "https://github.com/TranHoaiPhu/hardenship"
+    title: HardenShip
+    author:
+      name: "@TranHoaiPhu"
+      url: "https://github.com/TranHoaiPhu"
+    category: tools-scanning
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-21"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency static security scanner, UTF-8/UTF-16-LE secret scanner (redacted output), dist/ release-artifact gate (sourcemaps, bytecode, debug symbols, backups, signatures), STRIDE threat modeler, and GitHub Action with SARIF 2.1.0 output by [@TranHoaiPhu](https://github.com/TranHoaiPhu)"
