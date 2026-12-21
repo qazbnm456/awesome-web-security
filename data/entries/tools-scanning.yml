@@ -178,3 +178,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-secheader
+    url: "https://github.com/mayleaf/secheader"
+    title: SecHeader
+    author:
+      name: "@mayleaf"
+      url: "https://github.com/mayleaf"
+    category: tools-scanning
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-21"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency HTTP security-headers, CSP, HSTS, CORS, and cookie-flag auditor CLI, MCP server, and live web scanner (https://secheader.mayleaf.dev) that scores response headers and generates drop-in hardening configs for Nginx, Cloudflare, and Next.js by [@mayleaf](https://github.com/mayleaf)."
