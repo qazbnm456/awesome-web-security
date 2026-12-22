@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Single-binary intercepting proxy for HTTP, HTTPS, and WebSocket traffic that pauses and edits requests in flight, replays them, rewrites traffic with Lua hooks, and exports captures as HAR, curl, or raw HTTP, available as a terminal UI, web GUI, or headless REST API, by [@emanuele-em](https://github.com/emanuele-em)."
+  - id: tools-proxy-plonix
+    url: "https://github.com/SergeyMalych/plonix"
+    title: Plonix
+    author:
+      name: "@SergeyMalych"
+      url: "https://github.com/SergeyMalych"
+    category: tools-proxy
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-22"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Open-source desktop intercepting proxy and workbench for macOS and Windows with replay, per-user access checks and an MCP server for AI agents by [@SergeyMalych](https://github.com/SergeyMalych)."
