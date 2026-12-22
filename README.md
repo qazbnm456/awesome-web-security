@@ -579,6 +579,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 
 - [A2SV](https://github.com/hahwul/a2sv) - Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
 - [prowler](https://github.com/Alfresco/prowler) - Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
+- [scriptvouch-cli](https://github.com/karimdjermoun-svg/scriptvouch-cli) - MIT-licensed CLI, GitHub Action, and MCP server for PCI DSS 4.0.1 (6.4.3 & 11.6.1) payment-page script inventory and security header auditing by [@karimdjermoun-svg](https://github.com/karimdjermoun-svg).
 - [slurp](https://github.com/hehnope/slurp) - Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
 
 <a name="tools-command-injection"></a>
