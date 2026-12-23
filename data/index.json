@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-23T23:37:43Z",
   "categories": [
     {
       "key": "digests",
@@ -2212,6 +2212,25 @@
       "difficulty": "intermediate",
       "date_added": "2020-10-05",
       "archive_url": "https://web.archive.org/web/20260511151533/https://www.csoonline.com/article/567149/what-is-a-side-channel-attack-how-these-end-runs-around-encryption-put-everyone-at-risk.html",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "crypto-owasp-password-hashing-parameters-checker",
+      "url": "https://www.pwdfortress.com/en/tools/password-hashing-parameters",
+      "title": "OWASP Password Hashing Parameters Checker",
+      "author": {
+        "name": "PwdFortress",
+        "url": "https://www.pwdfortress.com/"
+      },
+      "category": "crypto",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-24",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },
