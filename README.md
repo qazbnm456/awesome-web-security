@@ -333,6 +333,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 
 - [Applied Crypto Hardening](https://bettercrypto.org/) - Written by [The bettercrypto.org Team](https://bettercrypto.org/).
 - [What is a Side-Channel Attack ?](https://www.csoonline.com/article/567149/what-is-a-side-channel-attack-how-these-end-runs-around-encryption-put-everyone-at-risk.html) - Written by [J.M Porup](https://www.csoonline.com/author/J.M.-Porup/).
+- [OWASP Password Hashing Parameters Checker](https://www.pwdfortress.com/en/tools/password-hashing-parameters) - Checks Argon2id, scrypt, bcrypt and PBKDF2 settings against the OWASP Password Storage Cheat Sheet and benchmarks PBKDF2 iterations in the browser.
 
 <a name="web-shell"></a>
 ### Web Shell
