@@ -50,3 +50,18 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-shipguard
+    url: "https://shipguard.kasumi-lab.duckdns.org"
+    title: ShipGuard
+    author:
+      name: "@Sa7cez"
+      url: "https://github.com/Sa7cez"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intro
+    date_added: "2026-12-25"
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Free deterministic launch-hygiene checker for public HTTPS sites: 23 checks across HTTPS, security headers, cookie flags, page metadata, robots.txt, sitemap.xml and exposed env/git/debug paths, with shareable evidence receipts."
