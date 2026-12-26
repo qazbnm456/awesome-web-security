@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-zero-egress-compliance-gate
+    url: "https://github.com/Liebreich-Software/zero-egress-compliance-gate"
+    title: Zero-Egress Compliance Gate
+    author:
+      name: "@Liebreich-Software"
+      url: "https://github.com/Liebreich-Software"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-26"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "MIT-licensed, zero-egress GitHub Action and pure Python 3 stdlib CLI for PR secret and security-invariant checks, SARIF 2.1.0 alerts, and RFC 8032 Ed25519-signed EU DORA, NIS2, AI Act, and ISO 27001 audit receipts."
