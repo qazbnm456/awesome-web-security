@@ -53,6 +53,9 @@ entries:
   - id: tools-auditing-shipguard
     url: "https://shipguard.kasumi-lab.duckdns.org"
     title: ShipGuard
+    author:
+      name: "@Sa7cez"
+      url: "https://github.com/Sa7cez"
     category: tools-auditing
     type: tool
     languages: [en]
