@@ -178,3 +178,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave)."
+  - id: tools-scanning-shellhunt-pro
+      url: "https://github.com/zohaibanwar77/ShellHunt-Pro"
+      title: ShellHunt-Pro
+      author:
+        name: "@zohaibanwar77"
+        url: "https://github.com/zohaibanwar77"
+      category: tools-scanning
+      type: tool
+      languages: [en]
+      difficulty: intermediate
+      date_added: "2026-12-27"
+      archive_url: null
+      last_checked: null
+      fingerprint: null
+      status: active
+    raw_rest: "Defensive web shell scanner for PHP/ASP/JSP/Node/Python/PowerShell with taint analysis, YARA-style rules and remediation guide by [@zohaibanwar77](https://github.com/zohaibanwar77)."
