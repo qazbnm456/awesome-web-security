@@ -580,6 +580,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [A2SV](https://github.com/hahwul/a2sv) - Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
 - [prowler](https://github.com/Alfresco/prowler) - Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
 - [slurp](https://github.com/hehnope/slurp) - Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
+- [Zero-Egress Compliance Gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed, zero-egress GitHub Action and pure Python 3 stdlib CLI for PR secret and security-invariant checks, SARIF 2.1.0 alerts, and RFC 8032 Ed25519-signed EU DORA, NIS2, AI Act, and ISO 27001 audit receipts.
 
 <a name="tools-command-injection"></a>
 ### Command Injection
