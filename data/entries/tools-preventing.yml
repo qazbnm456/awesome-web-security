@@ -194,3 +194,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Open-source collaborative IPS written in Go that analyzes visitor behavior and shares threat signals across a community of operators, maintained by [CrowdSec](https://github.com/crowdsecurity)."
+  - id: tools-preventing-paypage-guard-action
+    url: "https://github.com/Maffiay/paypage-guard-action"
+    title: PayPageGuard
+    author:
+      name: "@Maffiay"
+      url: "https://github.com/Maffiay"
+    category: tools-preventing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-26"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency Node.js GitHub Action for PCI-DSS v4.0.1 Req 6.4.3 and 11.6.1 payment-page script inventory, Subresource Integrity (SRI) and CSP linting, and scheduled HTTP/script tamper detection, by [@Maffiay](https://github.com/Maffiay)."
