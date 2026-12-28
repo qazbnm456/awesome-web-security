@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-28T06:56:14Z",
   "categories": [
     {
       "key": "digests",
@@ -8292,6 +8292,25 @@
       "difficulty": "intermediate",
       "date_added": "2026-07-30",
       "archive_url": "https://web.archive.org/web/20260821053518/https://github.com/emanuele-em/proxelar",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "tools-proxy-slurp",
+      "url": "https://github.com/slupsec/slurp",
+      "title": "Slurp",
+      "author": {
+        "name": "@slupsec",
+        "url": "https://github.com/slupsec"
+      },
+      "category": "tools-proxy",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-28",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },

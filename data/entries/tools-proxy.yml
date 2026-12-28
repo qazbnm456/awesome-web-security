@@ -50,3 +50,18 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Single-binary intercepting proxy for HTTP, HTTPS, and WebSocket traffic that pauses and edits requests in flight, replays them, rewrites traffic with Lua hooks, and exports captures as HAR, curl, or raw HTTP, available as a terminal UI, web GUI, or headless REST API, by [@emanuele-em](https://github.com/emanuele-em)."
+  - id: tools-proxy-slurp
+    url: "https://github.com/slupsec/slurp"
+    title: Slurp
+    author:
+      name: "@slupsec"
+      url: "https://github.com/slupsec"
+    category: tools-proxy
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-28"
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Intercepting proxy with a web UI that replays and fuzzes requests, compares responses across user roles, runs Nuclei HTTP templates on captured hosts, and exposes its traffic to AI assistants over MCP, by [@slupsec](https://github.com/slupsec)."
