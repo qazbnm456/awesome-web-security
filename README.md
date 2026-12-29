@@ -201,6 +201,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 
 - [Potential command injection in resolv.rb](https://github.com/ruby/ruby/pull/1777) - Written by [@drigg3r](https://github.com/drigg3r).
 - [PayloadsAllTheThings - Command Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection) - Written by [@swisskyrepo](https://github.com/swisskyrepo).
+- [Dockerfile Command Injection in Baseten Truss external_data URLs](https://hackerbane.com/case-studies/baseten-truss-dockerfile-injection) - Build-time shell breakout in Dockerfile Jinja templates and merged fixes (PRs #2616 and #2627), written by [Hackerbane](https://hackerbane.com/).
 
 <a name="orm-injection"></a>
 ### ORM Injection

@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-29T03:06:16Z",
   "categories": [
     {
       "key": "digests",
@@ -2136,6 +2136,25 @@
       "archive_url": "http://web.archive.org/web/20251215/https://github.com/payloadbox/command-injection-payload-list",
       "last_checked": null,
       "status": "archived-only"
+    },
+    {
+      "id": "command-injection-baseten-truss-dockerfile-injection",
+      "url": "https://hackerbane.com/case-studies/baseten-truss-dockerfile-injection",
+      "title": "Dockerfile Command Injection in Baseten Truss external_data URLs",
+      "author": {
+        "name": "Hackerbane",
+        "url": "https://hackerbane.com/"
+      },
+      "category": "command-injection",
+      "type": "article",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-29",
+      "archive_url": null,
+      "last_checked": null,
+      "status": "active"
     },
     {
       "id": "community-reddit",
