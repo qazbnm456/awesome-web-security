@@ -82,3 +82,19 @@ entries:
     fingerprint: null
     status: archived-only
     raw_rest: "Written by [@payloadbox](https://github.com/payloadbox)."
+  - id: command-injection-baseten-truss-dockerfile-injection
+    url: "https://hackerbane.com/case-studies/baseten-truss-dockerfile-injection"
+    title: "Dockerfile Command Injection in Baseten Truss external_data URLs"
+    author:
+      name: Hackerbane
+      url: "https://hackerbane.com/"
+    category: command-injection
+    type: article
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-29"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Build-time shell breakout in Dockerfile Jinja templates and merged fixes (PRs #2616 and #2627), written by [Hackerbane](https://hackerbane.com/)."
