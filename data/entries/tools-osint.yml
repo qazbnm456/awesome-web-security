@@ -399,3 +399,19 @@ entries:
     fingerprint: null
     status: archived-only
     raw_rest: "Free web toolkit for WHOIS/RDAP, DNS, IP geolocation, SSL certificate inspection and Certificate Transparency subdomain discovery."
+  - id: tools-osint-sumlator
+    url: "https://sumlator.com/explorer"
+    title: Sumlator
+    author:
+      name: "@tqpqpqp"
+      url: "https://github.com/tqpqpqp"
+    category: tools-osint
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-31"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Free zero-auth raw web-stack and HTTP header search engine across 6.5M+ crawled sites, 126M-domain Common Crawl backlink graph, reverse IP/subnet pivoting, shared tracker/favicon ownership networks, and passive web CVE exposure telemetry (also available via CLI and 20-tool MCP server) by [@tqpqpqp](https://github.com/tqpqpqp)."

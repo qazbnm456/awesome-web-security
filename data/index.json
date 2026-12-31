@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-31T02:42:20Z",
   "categories": [
     {
       "key": "digests",
@@ -7723,6 +7723,25 @@
       "archive_url": "https://web.archive.org/web/20260717015821/https://osintprojects.com/",
       "last_checked": null,
       "status": "archived-only"
+    },
+    {
+      "id": "tools-osint-sumlator",
+      "url": "https://sumlator.com/explorer",
+      "title": "Sumlator",
+      "author": {
+        "name": "@tqpqpqp",
+        "url": "https://github.com/tqpqpqp"
+      },
+      "category": "tools-osint",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-31",
+      "archive_url": null,
+      "last_checked": null,
+      "status": "active"
     },
     {
       "id": "tools-others-cyberchef",

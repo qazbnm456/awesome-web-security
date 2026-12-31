@@ -614,6 +614,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [Social Mapper](https://github.com/Greenwolf/social_mapper) - Social Media Enumeration & Correlation Tool by [Jacob Wilkin (Greenwolf)](https://github.com/Greenwolf).
 - [Marshall Extensions](https://github.com/bad-antics/marshall-extensions) - OSINT and security extensions for the Marshall privacy browser, providing reconnaissance and security-testing plugins by [@bad-antics](https://github.com/bad-antics).
 - [OpenBuckets](https://openbuckets.io/) - Search engine for misconfigured public cloud storage buckets across any provider.
+- [Sumlator](https://sumlator.com/explorer) - Free zero-auth raw web-stack and HTTP header search engine across 6.5M+ crawled sites, 126M-domain Common Crawl backlink graph, reverse IP/subnet pivoting, shared tracker/favicon ownership networks, and passive web CVE exposure telemetry (also available via CLI and 20-tool MCP server) by [@tqpqpqp](https://github.com/tqpqpqp).
 
 <a name="tools-sub-domain-enumeration"></a>
 #### Sub Domain Enumeration
