@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-pci-643-script-inventory-action
+    url: "https://github.com/kkhomej33-netizen/pci-643-script-inventory-action"
+    title: pci-643-script-inventory-action
+    author:
+      name: "@kkhomej33-netizen"
+      url: "https://github.com/kkhomej33-netizen"
+    category: tools-auditing
+    type: tool
+    languages: [en, zh]
+    difficulty: intermediate
+    date_added: "2027-01-01"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency Python CLI & GitHub Action for PCI DSS 6.4.3 / 11.6.1 checkout script inventory, SRI, inline SHA-384 baseline drift and HTTP security headers by [@kkhomej33-netizen](https://github.com/kkhomej33-netizen)."

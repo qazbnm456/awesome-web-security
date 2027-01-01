@@ -580,6 +580,7 @@ Then ask any web-security question and the skill activates on topics like XSS, S
 - [A2SV](https://github.com/hahwul/a2sv) - Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
 - [prowler](https://github.com/Alfresco/prowler) - Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
 - [slurp](https://github.com/hehnope/slurp) - Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
+- [pci-643-script-inventory-action](https://github.com/kkhomej33-netizen/pci-643-script-inventory-action) - Zero-dependency Python CLI & GitHub Action for PCI DSS 6.4.3 / 11.6.1 checkout script inventory, SRI, inline SHA-384 baseline drift and HTTP security headers by [@kkhomej33-netizen](https://github.com/kkhomej33-netizen).
 
 <a name="tools-command-injection"></a>
 ### Command Injection
