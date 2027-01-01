@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2027-01-01T08:27:59Z",
   "categories": [
     {
       "key": "digests",
@@ -6363,6 +6363,26 @@
       "difficulty": "intermediate",
       "date_added": "2019-08-24",
       "archive_url": "https://web.archive.org/web/20240930090310/https://github.com/hehnope/slurp",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "tools-auditing-pci-643-script-inventory-action",
+      "url": "https://github.com/kkhomej33-netizen/pci-643-script-inventory-action",
+      "title": "pci-643-script-inventory-action",
+      "author": {
+        "name": "@kkhomej33-netizen",
+        "url": "https://github.com/kkhomej33-netizen"
+      },
+      "category": "tools-auditing",
+      "type": "tool",
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2027-01-01",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },
