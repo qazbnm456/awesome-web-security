@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2027-01-01T04:54:15Z",
   "categories": [
     {
       "key": "digests",
@@ -6363,6 +6363,25 @@
       "difficulty": "intermediate",
       "date_added": "2019-08-24",
       "archive_url": "https://web.archive.org/web/20240930090310/https://github.com/hehnope/slurp",
+      "last_checked": null,
+      "status": "active"
+    },
+    {
+      "id": "tools-auditing-pci643-guard",
+      "url": "https://github.com/everlasting-data-labs/pci643-guard",
+      "title": "pci643-guard",
+      "author": {
+        "name": "@everlasting-data-labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "category": "tools-auditing",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2027-01-01",
+      "archive_url": null,
       "last_checked": null,
       "status": "active"
     },

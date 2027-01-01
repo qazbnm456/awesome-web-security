@@ -50,3 +50,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope)."
+  - id: tools-auditing-pci643-guard
+    url: "https://github.com/everlasting-data-labs/pci643-guard"
+    title: pci643-guard
+    author:
+      name: "@everlasting-data-labs"
+      url: "https://github.com/everlasting-data-labs"
+    category: tools-auditing
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2027-01-01"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Zero-dependency MIT CLI and GitHub Action for PCI-DSS v4.0.1 Req 6.4.3 & 11.6.1 payment-page script inventory, SRI hash verification, and CSP/HTTP security header drift auditing with SARIF 2.1.0 output by [@everlasting-data-labs](https://github.com/everlasting-data-labs)."
