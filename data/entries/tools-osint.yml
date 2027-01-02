@@ -400,11 +400,11 @@ entries:
     status: archived-only
     raw_rest: "Free web toolkit for WHOIS/RDAP, DNS, IP geolocation, SSL certificate inspection and Certificate Transparency subdomain discovery."
   - id: tools-osint-sumlator
-    url: "https://sumlator.com/explorer"
+    url: "https://sumlator.com/"
     title: Sumlator
     author:
       name: "@sumlator"
-      url: "https://github.com/sumlator/sumlator-mcp"
+      url: "https://github.com/sumlator"
     category: tools-osint
     type: tool
     languages: [en]
@@ -414,4 +414,4 @@ entries:
     last_checked: null
     fingerprint: null
     status: active
-    raw_rest: "Free zero-auth raw web-stack and HTTP header search engine across 8.9M+ crawled sites, 126M-domain Common Crawl backlink graph, reverse IP/subnet pivoting, shared tracker/favicon ownership networks, and passive web CVE exposure telemetry (also available via CLI and 28-tool MCP server) by [@sumlator](https://github.com/sumlator/sumlator-mcp)."
+    raw_rest: "Free zero-login Open Web Intelligence engine: multi-source website rankings (19.5M+ domains / 9 sources / 238 countries), raw HTML/header web stack search (8.9M+ sites & 126.1M backlinks), reverse IP/ASN/ownership graphs, SSL/header/SPF/DMARC/CVE security audits, public REST API, and 28-tool read-only MCP server by [@sumlator](https://github.com/sumlator)."
