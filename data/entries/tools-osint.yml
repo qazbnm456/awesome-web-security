@@ -403,8 +403,8 @@ entries:
     url: "https://sumlator.com/explorer"
     title: Sumlator
     author:
-      name: "@tqpqpqp"
-      url: "https://github.com/tqpqpqp"
+      name: "@sumlator"
+      url: "https://github.com/sumlator/sumlator-mcp"
     category: tools-osint
     type: tool
     languages: [en]
@@ -414,4 +414,4 @@ entries:
     last_checked: null
     fingerprint: null
     status: active
-    raw_rest: "Free zero-auth raw web-stack and HTTP header search engine across 6.5M+ crawled sites, 126M-domain Common Crawl backlink graph, reverse IP/subnet pivoting, shared tracker/favicon ownership networks, and passive web CVE exposure telemetry (also available via CLI and 20-tool MCP server) by [@tqpqpqp](https://github.com/tqpqpqp)."
+    raw_rest: "Free zero-auth raw web-stack and HTTP header search engine across 8.9M+ crawled sites, 126M-domain Common Crawl backlink graph, reverse IP/subnet pivoting, shared tracker/favicon ownership networks, and passive web CVE exposure telemetry (also available via CLI and 28-tool MCP server) by [@sumlator](https://github.com/sumlator/sumlator-mcp)."
