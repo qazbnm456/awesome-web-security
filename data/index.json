@@ -7729,8 +7729,8 @@
       "url": "https://sumlator.com/explorer",
       "title": "Sumlator",
       "author": {
-        "name": "@tqpqpqp",
-        "url": "https://github.com/tqpqpqp"
+        "name": "@sumlator",
+        "url": "https://github.com/sumlator/sumlator-mcp"
       },
       "category": "tools-osint",
       "type": "tool",
