@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-02T12:52:31Z",
+  "generated_at": "2026-12-31T02:42:20Z",
   "categories": [
     {
       "key": "digests",
@@ -7723,6 +7723,26 @@
       "archive_url": "https://web.archive.org/web/20260717015821/https://osintprojects.com/",
       "last_checked": null,
       "status": "archived-only"
+    },
+    {
+      "id": "tools-osint-sumlator",
+      "url": "https://sumlator.com/",
+      "title": "Sumlator",
+      "author": {
+        "name": "@sumlator",
+        "url": "https://github.com/sumlator/sumlator-mcp"
+      },
+      "category": "tools-osint",
+      "type": "tool",
+      "languages": [
+        "en"
+      ],
+      "difficulty": "intermediate",
+      "date_added": "2026-12-31",
+      "archive_url": null,
+      "last_checked": null,
+      "status": "active",
+      "raw_rest": "Free zero-login Open Web Intelligence engine: multi-source website rankings (19.5M+ domains / 9 sources / 238 countries), raw HTML/header web stack search (8.9M+ sites & 126.1M backlinks), reverse IP/ASN/ownership graphs, SSL/header/SPF/DMARC/CVE security audits, public REST API, and 28-tool read-only MCP server by [@sumlator](https://github.com/sumlator)."
     },
     {
       "id": "tools-others-cyberchef",
