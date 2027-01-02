@@ -7726,7 +7726,7 @@
     },
     {
       "id": "tools-osint-sumlator",
-      "url": "https://sumlator.com/explorer",
+      "url": "https://sumlator.com/",
       "title": "Sumlator",
       "author": {
         "name": "@sumlator",
@@ -7741,7 +7741,8 @@
       "date_added": "2026-12-31",
       "archive_url": null,
       "last_checked": null,
-      "status": "active"
+      "status": "active",
+      "raw_rest": "Free zero-login Open Web Intelligence engine: multi-source website rankings (19.5M+ domains / 9 sources / 238 countries), raw HTML/header web stack search (8.9M+ sites & 126.1M backlinks), reverse IP/ASN/ownership graphs, SSL/header/SPF/DMARC/CVE security audits, public REST API, and 28-tool read-only MCP server by [@sumlator](https://github.com/sumlator)."
     },
     {
       "id": "tools-others-cyberchef",
